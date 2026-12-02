@@ -1,19 +1,17 @@
 cards = [
-    [60, "Copper - ", "Treasure"], 
-    [40, "Silver -", "Treasure"],
-    [30, "Gold -", "Treasure"],
+    [120, "Copper - ", "Treasure"], 
+    [80, "Silver -", "Treasure"],
+    [60, "Gold -", "Treasure"],
     [12, "Platinum -", "Treasure"],
     
     [-6], [0], // Divider
     
-    [24, "Estate -", "Victory"],
-    [12, "Duchy -", "Victory"],
-    [12, "Province -", "Victory"],
+    [48, "Estate -", "Victory"],
+    [24, "Duchy -", "Victory"],
+    [24, "Province -", "Victory"],
     [12, "Colony -", "Victory"],
     
     [-6], [0], // Divider
     
-    [30, "Curse -", "Curse"],
+    [60, "Curse -", "Curse"],
 ];
-
-forceBoxLength = 2 * 72.4709 + 2.783 + 2.211;

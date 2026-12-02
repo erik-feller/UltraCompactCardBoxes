@@ -1,9 +1,9 @@
 include <DominionBoxHelper.scad>
 
-include <CONFIG_Prosperity.scad>
+include <CONFIG_Intrigue.scad>
 
-//current_object = "ALL";
-current_object = "TextPlate";
+current_object = "ALL";
+//current_object = "TextPlate";
 //current_object = "Action";
 //current_object = "Reaction";
 //current_object = "Treasure";

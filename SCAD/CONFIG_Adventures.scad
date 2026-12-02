@@ -1,0 +1,32 @@
+// Dominion Adventures - https://wiki.dominionstrategy.com/index.php/Adventures
+cards = [
+	[10, "Amulet -", "Action"],
+	[10, "Artificer -", "Action"],
+	[10, "Bridge Troll -", "Action"],
+	[10, "Caravan Guard -", "Action"],
+	[12, "Distant Lands -", "Victory"],
+	[10, "Dungeon -", "Action"],
+	[10, "Duplicate -", "Action"],
+	[10, "Gear -", "Action"],
+	[10, "Giant -", "Action"],
+	[10, "Guide -", "Action"],
+	[10, "Haunted Woods -", "Action"],
+	[10, "Hireling -", "Action"],
+	[10, "Lost City -", "Action"],
+	[10, "Magpie -", "Action"],
+	[10, "Messenger -", "Action"],
+	[10, "Miser -", "Action"],
+	[10, "Page -", "Action"],
+	[10, "Peasant -", "Action"],
+	[10, "Port -", "Action"],
+	[10, "Ranger -", "Action"],
+	[10, "Raze -", "Action"],
+	[10, "Relic -", "Treasure"],
+	[10, "Royal Carriage -", "Action"],
+	[10, "Storyteller -", "Action"],
+	[10, "Swamp Hag -", "Action"],
+	[10, "Transmogrify -", "Action"],
+	[10, "Treasure Trove -", "Treasure"],
+	[10, "Wine Merchant -", "Action"]
+];
+

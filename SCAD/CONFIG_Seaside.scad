@@ -1,7 +1,11 @@
+// Dominion Seaside (1st + 2nd Edition)
 cards = [
 	[10, "Ambassador -", "Action"],
+	[10, "Astrolabe -", "Treasure"],
 	[10, "Bazaar -", "Action"],
+	[10, "Blockade -", "Action"],
 	[10, "Caravan -", "Duration"],
+	[10, "Corsair -", "Action"],
 	[10, "Cutpurse -", "Action"],
 	[10, "Embargo -", "Action"],
 	[10, "Explorer -", "Action"],
@@ -24,9 +28,5 @@ cards = [
 	[10, "Treasure Map -", "Action"],
 	[10, "Treasury -", "Action"],
 	[10, "Warehouse -", "Action"],
-	[10, "Wharf -", "Duration"],
-
-    [-6], [0], // Divider
-
-	[26, "Randomizers -", "Action"]
+	[10, "Wharf -", "Duration"]
 ];

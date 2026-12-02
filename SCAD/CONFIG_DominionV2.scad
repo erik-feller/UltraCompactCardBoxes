@@ -1,10 +1,14 @@
+// Dominion Base (1st + 2nd Edition)
 cards = [
+	[10, "Adventurer -", "Action"],
 	[10, "Artisan -", "Action"],
 	[10, "Bandit -", "Action"],
 	[10, "Bureaucrat -", "Action"],
 	[10, "Cellar -", "Action"],
+	[10, "Chancellor -", "Action"],
 	[10, "Chapel -", "Action"],
 	[10, "Council Room -", "Action"],
+	[10, "Feast -", "Action"],
 	[10, "Festival -", "Action"],
 	[12, "Gardens -", "Victory"],
 	[10, "Harbinger -", "Action"],
@@ -20,10 +24,12 @@ cards = [
 	[10, "Remodel -", "Action"],
 	[10, "Sentry -", "Action"],
 	[10, "Smithy -", "Action"],
+	[10, "Spy -", "Action"],
+	[10, "Thief -", "Action"],
 	[10, "Throne Room -", "Action"],
 	[10, "Vassal -", "Action"],
 	[10, "Village -", "Action"],
 	[10, "Witch -", "Action"],
-	[10, "Workshop -", "Action"],
-	[26, "Randomizers -", "Action"]
+	[10, "Woodcutter -", "Action"],
+	[10, "Workshop -", "Action"]
 ];

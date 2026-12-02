@@ -1,16 +1,23 @@
 cards = [
+	[10, "Anvil -", "Treasure"],
 	[10, "Bank -", "Treasure"],
 	[10, "Bishop -", "Action"],
+	[10, "Charlatan -", "Action"],
 	[10, "City -", "Action"],
+	[10, "Clerk -", "Action"],
+	[10, "Collection -", "Treasure"],
 	[10, "Contraband -", "Treasure"],
 	[10, "Counting House -", "Action"],
+	[10, "Crystal Ball -", "Treasure"],
 	[10, "Expand -", "Action"],
 	[10, "Forge -", "Action"],
 	[10, "Goons -", "Action"],
 	[10, "Grand Market -", "Action"],
 	[10, "Hoard -", "Treasure"],
+	[10, "Investment -", "Treasure"],
 	[10, "King's Court -", "Action"],
 	[10, "Loan -", "Treasure"],
+	[10, "Magnate -", "Action"],
 	[10, "Mint -", "Action"],
 	[10, "Monument -", "Action"],
 	[10, "Mountebank -", "Action"],
@@ -19,13 +26,11 @@ cards = [
 	[10, "Rabble -", "Action"],
 	[10, "Royal Seal -", "Treasure"],
 	[10, "Talisman -", "Treasure"],
+	[10, "Tiara -", "Treasure"],
 	[10, "Trade Route -", "Action"],
 	[10, "Vault -", "Action"],
 	[10, "Venture -", "Treasure"],
-	[10, "WatchTower -", "Reaction"],
-	[10, "worker's Village -", "Action"],
-
-    [-6], [0], // Divider
-
-	[25, "Randomizers -", "Action"]
+	[10, "War Chest -", "Treasure"],
+	[10, "Watchtower -", "Reaction"],
+	[10, "Worker's Village -", "Action"]
 ];

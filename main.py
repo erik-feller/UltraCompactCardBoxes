@@ -1,13 +1,13 @@
 import os
-
+import sys
+FREECADPATH = '/usr/lib/freecad/lib'
+sys.path.append(FREECADPATH)
 import FreeCAD as App
-import FreeCADGui as Gui
 import Part
 import math
 import PartDesign
 import re
 from freecad import module_io
-Gui.showMainWindow()
 
 def get_top_faces(obj):
     flat_faces = []
@@ -37,6 +37,7 @@ def copyFile(source, dest):
 
 
 def setupConfig(template_scad, config):
+    print(template_scad)
     if not os.path.exists(config):
         os.mkdir(config)
 
@@ -60,6 +61,8 @@ def setupConfig(template_scad, config):
 
 def generate(input_file):
 
+    print("generating input " + input_file)
+
     module_io.OpenInsertObject("importCSG", input_file, "open")
 
     # get the 3D model document
@@ -77,7 +80,8 @@ def generate(input_file):
     feature = objects[0]
     body = doc.addObject('PartDesign::Body','Body')
     feature.adjustRelativeLinks(body)
-    body.ViewObject.dropObject(feature,None,'',[])
+    body.BaseFeature = feature
+    doc.recompute()
     feature = doc.getObject('BaseFeature')
 
     edge_to_faces = dict()
@@ -117,8 +121,10 @@ def generate(input_file):
 
 # Defining main function
 def main():
-    for config in ['Basic', 'DominionV2', 'Prosperity', 'Seaside', 'GuildsCornucopia']:
-        for template_scad in ["DominionBox.scad", "DominionLid.scad"]:
+    print("---------------------")
+    for config in ['DominionV2']:
+        for template_scad in ["DominionBox.scad", "DominionLid.scad", "DominionText.scad"]:
+            print(template_scad)
             input_file = setupConfig(template_scad, config)
             generate(input_file)
 
